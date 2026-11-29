@@ -27,6 +27,13 @@
       "pages": [
         { "title": "Reference routes", "href": "/reference-routes" }
       ]
+    },
+    {
+      "group": "TradingView research library",
+      "pages": [
+        { "title": "Library overview", "href": "/tradingview-library" },
+        { "title": "80 Insights guides", "href": "/tradingview-library/insights-80-tradingview-research-guides" }
+      ]
     }
   ],
   "content": { "headerDepth": 3, "showPageTitle": true },
